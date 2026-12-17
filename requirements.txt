@@ -1,1 +1,2 @@
-หห
+streamlit
+python-docx
